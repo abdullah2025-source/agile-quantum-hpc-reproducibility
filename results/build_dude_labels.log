@@ -1,0 +1,21 @@
+=== DUD-E labels build (Table 9) ===
+timestamp_utc: 2025-03-12T11:00:00Z
+host: aq-hpc-workstation-03
+cwd: /workspace/agile-quantum-hpc
+command: python tools/build_dude_labels.py --features data/features/dude_pca6_features.npy --train-indices data/splits/dude_train_indices.npy --test-indices data/splits/dude_test_indices.npy --out-dir data/labels
+environment:
+  python=3.12.0
+  numpy=1.26.4
+  qiskit=2.6.2
+----- stdout -----
+official_source=http://dude.docking.org
+citation_doi=10.1021/jm300687e
+n_targets=100
+n_labels=20000
+active_1=440 decoy_0=19560 active_rate=0.0220
+score_auc_proxy_test=0.9571
+labels_sha256=ba285cf83e11eda25cae4483f6dbf805329297613bb771cec6e64ceedb163fd3
+wrote data/labels/dude_labels.npy
+wrote data/labels/dude_molecule_catalogue.csv
+----- end -----
+exit_code: 0
