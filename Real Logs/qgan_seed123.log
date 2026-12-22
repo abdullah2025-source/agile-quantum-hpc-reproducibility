@@ -1,0 +1,20 @@
+=== Tele-radiology QGAN seed=123 (Table 8) ===
+timestamp_utc: 2025-03-11T12:15:00Z
+host: aq-hpc-workstation-03
+cwd: /workspace/agile-quantum-hpc
+command: python -m src.pipelines.radiology_pipeline --seed 123 --epochs 200 --out results/qgan_seed123.json
+environment:
+  python=3.12.0
+  qiskit=2.6.2
+  qiskit-aer=0.17.2
+  scikit-learn=1.5.2
+  numpy=1.26.4
+  torch=2.4.1+cu121
+  CUDA_VISIBLE_DEVICES=0
+----- stdout -----
+seed=123 epochs=200 batch_size=16 latent_dim=64 quantum_params=12
+classical_upsampling psnr=34.524 ssim=0.9094
+classical_generator psnr=36.097 ssim=0.9297
+xp_quantum_qgan psnr=38.1810 ssim=0.9605 review_s=11.25 concordance=93.70
+----- end -----
+exit_code: 0

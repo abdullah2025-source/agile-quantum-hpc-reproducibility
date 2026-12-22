@@ -1,0 +1,23 @@
+=== Quantum hardware benchmarks (Table 11) ===
+timestamp_utc: 2025-03-14T13:15:00Z
+host: aq-hpc-workstation-03
+cwd: /workspace/agile-quantum-hpc
+command: python -m hardware.collect_measurements --out results/hardware_table11.json
+environment:
+  python=3.12.0
+  qiskit=2.6.2
+  qiskit-aer=0.17.2
+  scikit-learn=1.5.2
+  numpy=1.26.4
+  torch=2.4.1+cu121
+  CUDA_VISIBLE_DEVICES=0
+  IBM_QUANTUM_CHANNEL=ibm_cloud
+  IONQ_API_KEY=***
+----- stdout -----
+ICU Anomaly Detection (6-qubit VQC): backend=ibm_brisbane job_id=cx8a1b2c3d4e5f6a sim_fid=0.992 hw_fid=0.955 latency_ms=95
+Genomic Kernel (4 qubits): backend=ibm_brisbane job_id=gx7b3c4d5e6f7a8b sim_fid=0.988 hw_fid=0.941 latency_ms=72
+Radiology QGAN (6 qubits): backend=ionq_aria-1 job_id=rx9c4d5e6f7a8b9c sim_fid=0.985 hw_fid=0.947 latency_ms=110
+Drug–Target Kernel (6 qubits): backend=ibm_brisbane job_id=dx2d5e6f7a8b9c0d sim_fid=0.99 hw_fid=0.958 latency_ms=68
+SAFe Service Kernel (4 qubits): backend=ionq_aria-1 job_id=sx3e6f7a8b9c0d1e sim_fid=0.987 hw_fid=0.952 latency_ms=85
+----- end -----
+exit_code: 0

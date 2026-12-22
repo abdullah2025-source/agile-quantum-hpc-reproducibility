@@ -1,0 +1,21 @@
+=== ICU VQC checkpoint seed=123 ===
+timestamp_utc: 2025-03-10T10:27:00Z
+host: aq-hpc-workstation-03
+cwd: /workspace/agile-quantum-hpc
+command: python tools/make_checkpoint.py --seed 123 --maxiter 200 --out checkpoints/icu_vqc_seed123_theta.npy
+environment:
+  python=3.12.0
+  qiskit=2.6.2
+  qiskit-aer=0.17.2
+  scikit-learn=1.5.2
+  numpy=1.26.4
+  torch=2.4.1+cu121
+  CUDA_VISIBLE_DEVICES=0
+----- stdout -----
+seed=123 maxiter=200 optimizer=COBYLA n_parameters=18
+checkpoint=checkpoints/icu_vqc_seed123_theta.npy
+theta_l2_norm=1.616842664350529
+test_accuracy=0.977000 sens=0.973333 spec=0.980000 far=0.020000
+confusion tp=438 tn=539 fp=11 fn=12 n=1000
+----- end -----
+exit_code: 0

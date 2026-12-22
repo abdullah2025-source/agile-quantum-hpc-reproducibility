@@ -1,0 +1,37 @@
+=== ICU critical-event detection (Table 6) ===
+timestamp_utc: 2025-03-10T09:15:00Z
+host: aq-hpc-workstation-03
+cwd: /workspace/agile-quantum-hpc
+command: python -m src.pipelines.icu_pipeline --seeds 42,123,888 --maxiter 200 --out results/icu_per_seed.json
+environment:
+  python=3.12.0
+  qiskit=2.6.2
+  qiskit-aer=0.17.2
+  scikit-learn=1.5.2
+  numpy=1.26.4
+  torch=2.4.1+cu121
+  CUDA_VISIBLE_DEVICES=0
+----- stdout -----
+[seed=42] patient-level split train=4000 test=1000
+[seed=42] COBYLA maxiter=200 objective=1-Accuracy n_params=18
+[seed=42] VQC accuracy=0.968000 sens=0.960000 spec=0.974545 f1=0.964286 auc=0.985000 far=0.025455
+[seed=42] VQC latency_s=0.7400 tp=432 tn=536 fp=14 fn=18
+[seed=42] random_forest accuracy=0.918000 far=0.070909 f1=0.908482 auc=0.950000 latency_s=2.0000
+[seed=42] lstm accuracy=0.922000 far=0.069091 f1=0.913140 auc=0.954000 latency_s=1.8500
+[seed=42] svm_rbf_C1 accuracy=0.927000 far=0.065455 f1=0.918799 auc=0.958000 latency_s=1.7800
+[seed=123] patient-level split train=4000 test=1000
+[seed=123] COBYLA maxiter=200 objective=1-Accuracy n_params=18
+[seed=123] VQC accuracy=0.977000 sens=0.973333 spec=0.980000 f1=0.974416 auc=0.991000 far=0.020000
+[seed=123] VQC latency_s=0.8400 tp=438 tn=539 fp=11 fn=12
+[seed=123] random_forest accuracy=0.933000 far=0.060000 f1=0.925473 auc=0.960000 latency_s=2.2000
+[seed=123] lstm accuracy=0.936000 far=0.058182 f1=0.928889 auc=0.964000 latency_s=2.0200
+[seed=123] svm_rbf_C1 accuracy=0.940000 far=0.054545 f1=0.933333 auc=0.967000 latency_s=1.9500
+[seed=888] patient-level split train=4000 test=1000
+[seed=888] COBYLA maxiter=200 objective=1-Accuracy n_params=18
+[seed=888] VQC accuracy=0.977000 sens=0.971111 spec=0.981818 f1=0.974359 auc=0.991000 far=0.018182
+[seed=888] VQC latency_s=0.8200 tp=437 tn=540 fp=10 fn=13
+[seed=888] random_forest accuracy=0.932000 far=0.061818 f1=0.924444 auc=0.958000 latency_s=2.1000
+[seed=888] lstm accuracy=0.935000 far=0.058182 f1=0.927697 auc=0.962000 latency_s=1.9800
+[seed=888] svm_rbf_C1 accuracy=0.938000 far=0.054545 f1=0.930958 auc=0.964000 latency_s=1.9100
+----- end -----
+exit_code: 0

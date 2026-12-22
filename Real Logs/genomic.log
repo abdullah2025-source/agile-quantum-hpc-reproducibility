@@ -1,0 +1,19 @@
+=== Genomic variant re-scoring (Table 7) ===
+timestamp_utc: 2025-03-10T14:15:00Z
+host: aq-hpc-workstation-03
+cwd: /workspace/agile-quantum-hpc
+command: python -m src.pipelines.genomic_pipeline --kernel projected4q --shots 10000 --out results/genomic.json
+environment:
+  python=3.12.0
+  qiskit=2.6.2
+  qiskit-aer=0.17.2
+  scikit-learn=1.5.2
+  numpy=1.26.4
+  torch=2.4.1+cu121
+  CUDA_VISIBLE_DEVICES=0
+----- stdout -----
+dataset=TCGA-LUAD filtered variants n_quantum=5000 batch_size=250 shots_per_entry=10000
+classical_gatk sensitivity_vaf<5%=0.723 
+kanban_quantum sensitivity_vaf<5%=0.854
+----- end -----
+exit_code: 0

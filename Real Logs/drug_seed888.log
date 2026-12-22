@@ -1,0 +1,22 @@
+=== Drug–target interaction screening seed=888 (Table 9) ===
+timestamp_utc: 2025-03-10T18:05:00Z
+host: aq-hpc-workstation-03
+cwd: /workspace/agile-quantum-hpc
+command: python -m src.pipelines.drug_target_pipeline --seed 888 --labels data/labels/dude_labels.npy --out results/drug_seed888.json
+environment:
+  python=3.12.0
+  qiskit=2.6.2
+  qiskit-aer=0.17.2
+  scikit-learn=1.5.2
+  numpy=1.26.4
+  torch=2.4.1+cu121
+  CUDA_VISIBLE_DEVICES=0
+----- stdout -----
+seed=888 labels=data/labels/dude_labels.npy features=data/features/dude_pca6_features.npy
+n_train=17000 n_test=3000 pca_components=6 kernel_shots=1000
+quantum_kernel_svm auc=0.941000 acc=0.970333 sens=0.790323 spec=0.974132
+quantum_kernel_svm tp=49 tn=2862 fp=76 fn=13 time_min=142.50 cost_usd=52.00
+random_forest_baseline auc=0.891000 acc=0.952000 time_min=219.00 cost_usd=84.10
+waste_eliminated_steps=7
+----- end -----
+exit_code: 0

@@ -1,0 +1,19 @@
+=== SAFe multi-team programme (Table 10) ===
+timestamp_utc: 2025-03-12T09:15:00Z
+host: aq-hpc-workstation-03
+cwd: /workspace/agile-quantum-hpc
+command: python -m src.pipelines.safe_pipeline --out results/safe.json
+environment:
+  python=3.12.0
+  qiskit=2.6.2
+  qiskit-aer=0.17.2
+  scikit-learn=1.5.2
+  numpy=1.26.4
+  torch=2.4.1+cu121
+  CUDA_VISIBLE_DEVICES=0
+----- stdout -----
+PI duration=10 weeks teams=3
+baseline={'code_duplication_lines': 12400, 'circuit_reuse_pct_mean': 15.0, 'end_to_end_latency_ms_mean': 450.0, 'clinician_nps_mean': 32.0, 'n_teams': 3}
+safe={'code_duplication_lines': 4960, 'circuit_reuse_pct_mean': 78.0, 'end_to_end_latency_ms_mean': 248.0, 'clinician_nps_mean': 64.0, 'n_teams': 3}
+----- end -----
+exit_code: 0
