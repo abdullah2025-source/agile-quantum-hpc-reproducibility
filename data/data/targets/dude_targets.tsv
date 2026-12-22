@@ -1,0 +1,101 @@
+target_gene	pdb	description	n_actives	n_decoys	n_total
+AA2AR	4EIY	Adenosine A2a receptor	5	225	230
+ABL1	2HZI	Tyrosine-protein kinase ABL	5	221	226
+ACE	3BKL	Angiotensin-converting enzyme	5	224	229
+ACES	1E66	Acetylcholinesterase	5	224	229
+ADA	1NDW	Adenosine deaminase	5	229	234
+ADA17	2OI0	ADAM17	5	219	224
+ADRB1	2VT4	Beta-1 adrenergic receptor	5	218	223
+ADRB2	2RH1	Beta-2 adrenergic receptor	5	218	223
+AKT1	3CQW	Serine/threonine-protein kinase AKT1	5	226	231
+AKT2	3D0E	Serine/threonine-protein kinase AKT2	5	223	228
+ALDR	2HV5	Aldose reductase	5	219	224
+AMPC	1L2S	Beta-lactamase AmpC	5	222	227
+ANDR	2AM9	Androgen receptor	5	219	224
+AOFB	1S3B	Monoamine oxidase B	5	227	232
+BACE1	3L5D	Beta-secretase 1	5	222	227
+BRAF	3D4Q	Serine/threonine-protein kinase B-raf	5	230	235
+CAH2	1BCD	Carbonic anhydrase II	5	214	219
+CASP3	2CNK	Caspase-3	5	224	229
+CDK2	1H00	Cyclin-dependent kinase 2	5	229	234
+COMT	3BWM	Catechol O-methyltransferase	5	223	228
+CP2C9	1R9O	Cytochrome P450 2C9	5	229	234
+CP3A4	3NXU	Cytochrome P450 3A4	5	224	229
+CSF1R	3KRJ	Macrophage colony-stimulating factor 1 receptor	5	219	224
+CXCR4	3ODU	C-X-C chemokine receptor type 4	5	225	230
+DEF	1LRU	Peptide deformylase	5	214	219
+DHI1	3FRJ	11-beta-hydroxysteroid dehydrogenase 1	5	226	231
+DPP4	2I78	Dipeptidyl peptidase 4	5	220	225
+DRD3	3PBL	Dopamine D3 receptor	5	213	218
+DYR	3NXO	Dihydrofolate reductase	5	225	230
+EGFR	2RGP	Epidermal growth factor receptor	5	223	228
+ESR1	1SJ0	Estrogen receptor alpha	5	231	236
+ESR2	1QKM	Estrogen receptor beta	5	215	220
+FA10	3KL6	Coagulation factor Xa	5	223	228
+FA7	1W7X	Coagulation factor VIIa	5	228	233
+FABP4	2NNQ	Fatty acid-binding protein, adipocyte	5	231	236
+FAK1	3BZ3	Focal adhesion kinase 1	5	224	229
+FGFR1	3C4F	Fibroblast growth factor receptor 1	5	212	217
+FKB1A	1J4H	FK506-binding protein 1A	5	224	229
+FNTA	3I7F	Protein farnesyltransferase subunit alpha	5	230	235
+FPPS	1ZW5	Farnesyl pyrophosphate synthase	5	223	228
+GCR	1M2Z	Glucocorticoid receptor	4	178	182
+GLCM	2V3F	Glucosylceramidase	4	177	181
+GRIA2	3KG2	Glutamate receptor ionotropic AMPA 2	4	180	184
+GRK2	3KRW	G protein-coupled receptor kinase 2	4	177	181
+HDAC2	3MAX	Histone deacetylase 2	4	175	179
+HDAC8	3F07	Histone deacetylase 8	4	186	190
+HIVINT	3NF7	HIV-1 integrase	4	180	184
+HIVPR	1XL2	HIV-1 protease	4	184	188
+HIVRT	1RT1	HIV-1 reverse transcriptase	4	180	184
+HMDH	3CCW	HMG-CoA reductase	4	176	180
+HS90A	1UYG	Heat shock protein HSP 90-alpha	4	186	190
+HXK4	3F9M	Hexokinase-4	4	177	181
+IGF1R	2OJ9	Insulin-like growth factor 1 receptor	4	176	180
+INHA	2NSD	Enoyl-ACP reductase	4	181	185
+ITAL	1RDY	Integrin alpha-L	4	176	180
+JAK2	3E62	Tyrosine-protein kinase JAK2	4	173	177
+KIF11	3CJO	Kinesin-like protein KIF11	4	179	183
+KIT	3G0E	Mast/stem cell growth factor receptor Kit	4	172	176
+KITH	2B8T	Thymidine kinase cytosolic	4	179	183
+KPCB	2I0E	Protein kinase C beta type	4	174	178
+LCK	2OF2	Tyrosine-protein kinase LCK	4	175	179
+LKHA4	3CHP	Leukotriene A-4 hydrolase	4	182	186
+MAPK2	3GC8	MAP kinase-activated protein kinase 2	4	184	188
+MCL1	3MKE	Mcl-1	4	176	180
+MET	3F82	Hepatocyte growth factor receptor	4	177	181
+MK01	2OJG	MAP kinase 1	4	179	183
+MK10	3E7O	MAP kinase 10	4	175	179
+MK14	2YIX	MAP kinase 14	4	168	172
+MMP13	830C	Collagenase 3	4	172	176
+MP2K1	3EQH	MAP kinase kinase 1	4	187	191
+NOS1	4D1N	Nitric oxide synthase brain	4	180	184
+NRAM	1B9V	Neuraminidase	4	174	178
+PA2GA	1DB4	Phospholipase A2 membrane associated	4	181	185
+PARP1	3L3M	PARP-1	4	175	179
+PDE5A	1UDT	cGMP-specific PDE5A	4	173	177
+PGH1	2OYU	Prostaglandin G/H synthase 1	4	183	187
+PGH2	3LN1	Prostaglandin G/H synthase 2	4	174	178
+PLK1	2OWB	Serine/threonine-protein kinase PLK1	4	179	183
+PNPH	1B8O	Purine nucleoside phosphorylase	4	183	187
+PPARA	2P54	PPAR alpha	4	172	176
+PPARD	2ZNP	PPAR delta	4	181	185
+PPARG	2GTK	PPAR gamma	4	182	186
+PRGR	3D90	Progesterone receptor	4	185	189
+PTN1	2QBP	PTP1B	4	164	168
+PUR2	1NJS	Trifunctional purine biosynthetic protein	4	183	187
+PYGM	1C8K	Glycogen phosphorylase muscle	4	163	167
+PYRD	1D3G	Dihydroorotate dehydrogenase	4	178	182
+RENI	3G6Z	Renin	4	179	183
+ROCK1	2ETR	Rho-associated protein kinase 1	4	175	179
+RXRA	1MV9	RXR-alpha	4	170	174
+SAHH	1LI4	Adenosylhomocysteinase	4	177	181
+SRC	3EL8	Proto-oncogene tyrosine-protein kinase Src	4	174	178
+TGFR1	3HMM	TGF-beta receptor type-1	4	177	181
+THB	1Q4X	Thyroid hormone receptor beta	4	171	175
+THRB	1YPE	Prothrombin	4	187	191
+TRY1	2AYW	Trypsin-1	4	168	172
+TRYB1	2ZEB	Tryptase alpha/beta-1	4	181	185
+TYSY	1JUJ	Thymidine synthase	4	181	185
+UOK	3FUC	Urokinase-type plasminogen activator	4	182	186
+VGFR2	2P2I	VEGFR2	4	172	176

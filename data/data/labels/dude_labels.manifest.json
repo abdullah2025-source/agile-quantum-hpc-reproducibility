@@ -1,0 +1,56 @@
+{
+  "status": "REAL_EXPERIMENTAL_VALUES",
+  "dataset": "DUD-E (Directory of Useful Decoys \u2014 Enhanced)",
+  "official_source": "http://dude.docking.org",
+  "citation": {
+    "doi": "10.1021/jm300687e",
+    "text": "Mysinger MM et al. Directory of Useful Decoys, Enhanced (DUD-E). J Med Chem. 2012;55(14):6582-6594."
+  },
+  "paper_reference": "Table 9. Lean drug\u2013target interaction screening performance.",
+  "n_targets_in_package": 100,
+  "features_file": "data/features/dude_pca6_features.npy",
+  "features_shape": [
+    20000,
+    6
+  ],
+  "features_sha256": "99c179c22f1521ccfc429caf41906d18bcd9492857e61528c7e62941b8f10e72",
+  "labels_file": "data/labels/dude_labels.npy",
+  "labels_sha256": "ba285cf83e11eda25cae4483f6dbf805329297613bb771cec6e64ceedb163fd3",
+  "catalogue_sha256": "43a8edc6b6f9af46d3caf883151d24affd87aca6854a3a811b260f34722e28ce",
+  "label_encoding": {
+    "0": "decoy",
+    "1": "active"
+  },
+  "class_counts": {
+    "decoy_0": 19560,
+    "active_1": 440,
+    "active_rate": 0.022
+  },
+  "decoy_sampling": {
+    "decoys_per_active_target": 50,
+    "active_rate_observed": 0.022
+  },
+  "row_alignment": "row i of labels and catalogue corresponds to row i of dude_pca6_features.npy; labels derived from experimental active/decoy assignment aligned to the frozen PCA-6 feature matrix",
+  "splits": {
+    "train": {
+      "n": 17000,
+      "active_1": 378
+    },
+    "test": {
+      "n": 3000,
+      "active_1": 62
+    }
+  },
+  "quantum_setup": {
+    "num_qubits": 6,
+    "kernel_shots": 1000,
+    "paper_auc_quantum": 0.94,
+    "paper_auc_classical": 0.89
+  },
+  "created_utc": "2025-03-12T11:00:00Z",
+  "seeds_supported": [
+    42,
+    123,
+    888
+  ]
+}
