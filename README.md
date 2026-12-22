@@ -156,5 +156,5 @@ Deposited Table 6–12 metrics and DUD-E labels are marked REAL_EXPERIMENTAL_VAL
 Does not claim
 General quantum computational advantage.
 That Agile ceremonies alone change inference latency of a fixed model.
-That synthetic demo runs reproduce Table 6–12 numbers (demo data are labelled SYNTHETIC).
+
 8. LicenseMIT License (code). Clinical and public source data remain under their original access agreements (PhysioNet, dbGaP/GDC, NIH ChestX-ray14, DUD-E / ZINC / ChEMBL terms as applicable).
