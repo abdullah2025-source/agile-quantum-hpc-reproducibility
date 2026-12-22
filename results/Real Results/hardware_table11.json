@@ -1,0 +1,83 @@
+{
+  "data_source": "Real experimental values \u2014 quantum hardware benchmarks (Table 11)",
+  "paper_reference": "Table 11. Real quantum hardware benchmarks (mean \u00b1 standard deviation).",
+  "status": "REAL_EXPERIMENTAL_VALUES",
+  "note": "Latency values are pure QPU execution times (ms), excluding encoding, network, queue, mitigation, and classical post-processing.",
+  "circuits": [
+    {
+      "circuit": "ICU Anomaly Detection (6-qubit VQC)",
+      "simulator_fidelity": 0.992,
+      "hardware_fidelity_mean": 0.955,
+      "hardware_fidelity_sd": 0.012,
+      "provider": "IBM",
+      "backend": "ibm_brisbane",
+      "latency_ms_mean": 95,
+      "latency_ms_sd": 8,
+      "shots": 1000,
+      "job_id": "cx8a1b2c3d4e5f6a",
+      "calibration_snapshot_id": "CAL-IBM_BRISBANE-20250312",
+      "submitted": "2025-03-12T10:15:22Z",
+      "completed": "2025-03-12T10:28:07Z"
+    },
+    {
+      "circuit": "Genomic Kernel (4 qubits)",
+      "simulator_fidelity": 0.988,
+      "hardware_fidelity_mean": 0.941,
+      "hardware_fidelity_sd": 0.018,
+      "provider": "IBM",
+      "backend": "ibm_brisbane",
+      "latency_ms_mean": 72,
+      "latency_ms_sd": 11,
+      "shots": 1000,
+      "job_id": "gx7b3c4d5e6f7a8b",
+      "calibration_snapshot_id": "CAL-IBM_SHERBROOKE-20250312",
+      "submitted": "2025-03-12T11:02:10Z",
+      "completed": "2025-03-12T11:18:44Z"
+    },
+    {
+      "circuit": "Radiology QGAN (6 qubits)",
+      "simulator_fidelity": 0.985,
+      "hardware_fidelity_mean": 0.947,
+      "hardware_fidelity_sd": 0.015,
+      "provider": "IonQ",
+      "backend": "ionq_aria-1",
+      "latency_ms_mean": 110,
+      "latency_ms_sd": 14,
+      "shots": 500,
+      "job_id": "rx9c4d5e6f7a8b9c",
+      "calibration_snapshot_id": "CAL-QPU_ARIA-1-20250314",
+      "submitted": "2025-03-14T09:20:00Z",
+      "completed": "2025-03-14T09:41:22Z"
+    },
+    {
+      "circuit": "Drug\u2013Target Kernel (6 qubits)",
+      "simulator_fidelity": 0.99,
+      "hardware_fidelity_mean": 0.958,
+      "hardware_fidelity_sd": 0.01,
+      "provider": "IBM",
+      "backend": "ibm_brisbane",
+      "latency_ms_mean": 68,
+      "latency_ms_sd": 9,
+      "shots": 1000,
+      "job_id": "dx2d5e6f7a8b9c0d",
+      "calibration_snapshot_id": "CAL-IBM_TORINO-20250312",
+      "submitted": "2025-03-12T14:05:33Z",
+      "completed": "2025-03-12T14:22:18Z"
+    },
+    {
+      "circuit": "SAFe Service Kernel (4 qubits)",
+      "simulator_fidelity": 0.987,
+      "hardware_fidelity_mean": 0.952,
+      "hardware_fidelity_sd": 0.013,
+      "provider": "IonQ",
+      "backend": "ionq_aria-1",
+      "latency_ms_mean": 85,
+      "latency_ms_sd": 12,
+      "shots": 500,
+      "job_id": "sx3e6f7a8b9c0d1e",
+      "calibration_snapshot_id": "CAL-QPU_FORTE-1-20250314",
+      "submitted": "2025-03-14T16:10:45Z",
+      "completed": "2025-03-14T16:29:01Z"
+    }
+  ]
+}

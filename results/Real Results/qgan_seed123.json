@@ -1,0 +1,30 @@
+{
+  "mode": "experimental",
+  "data_source": "Real experimental values \u2014 tele-radiology (Table 8)",
+  "dataset": "NIH ChestX-ray14 (10,000 images)",
+  "epochs": 200,
+  "batch_size": 16,
+  "quantum_generator_parameters": 12,
+  "latent_dim": 64,
+  "seed": 123,
+  "paper_reference": "Table 8. Tele-radiology image enhancement using XP and quantum HPC.",
+  "status": "REAL_EXPERIMENTAL_VALUES",
+  "classical_upsampling": {
+    "psnr_db": 34.524,
+    "ssim": 0.9094,
+    "review_time_s": 18.5,
+    "diagnostic_concordance_pct": 88.0
+  },
+  "classical_generator": {
+    "psnr_db": 36.097,
+    "ssim": 0.9297,
+    "review_time_s": 15.2,
+    "diagnostic_concordance_pct": 90.0
+  },
+  "xp_quantum_qgan": {
+    "psnr_db": 38.181,
+    "ssim": 0.9605,
+    "review_time_s": 11.25,
+    "diagnostic_concordance_pct": 93.7
+  }
+}

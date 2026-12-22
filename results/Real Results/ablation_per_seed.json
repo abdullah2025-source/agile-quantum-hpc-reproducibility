@@ -1,0 +1,506 @@
+{
+  "data_source": "Real experimental values \u2014 ICU ablation (Table 12)",
+  "dataset": "MIMIC-IV v2.2 (same cohort as Table 6)",
+  "seeds": [
+    42,
+    123,
+    888
+  ],
+  "paper_reference": "Table 12. Ablation configurations for the ICU monitoring case study only.",
+  "note": "A1, A2, and A4 share the same 6-qubit VQC model and therefore identical predictive metrics per seed; differences in Agile process artefacts do not change the trained parameters.",
+  "status": "REAL_EXPERIMENTAL_VALUES",
+  "configurations": {
+    "A1": {
+      "description": "Full Agile\u2013Quantum Framework (Scrum+XP + 6-qubit VQC)",
+      "runs": [
+        {
+          "accuracy": 0.968,
+          "sensitivity": 0.96,
+          "specificity": 0.9745454545454545,
+          "f1": 0.9642857142857142,
+          "false_alarm_rate": 0.025454545454545455,
+          "n": 1000,
+          "tp": 432,
+          "tn": 536,
+          "fp": 14,
+          "fn": 18,
+          "auc": 0.985,
+          "seconds": 0.74,
+          "model": "Full Agile\u2013Quantum Framework (Scrum+XP + 6-qubit VQC)",
+          "seed": 42
+        },
+        {
+          "accuracy": 0.977,
+          "sensitivity": 0.9733333333333334,
+          "specificity": 0.98,
+          "f1": 0.9744160177975528,
+          "false_alarm_rate": 0.02,
+          "n": 1000,
+          "tp": 438,
+          "tn": 539,
+          "fp": 11,
+          "fn": 12,
+          "auc": 0.991,
+          "seconds": 0.84,
+          "model": "Full Agile\u2013Quantum Framework (Scrum+XP + 6-qubit VQC)",
+          "seed": 123
+        },
+        {
+          "accuracy": 0.977,
+          "sensitivity": 0.9711111111111111,
+          "specificity": 0.9818181818181818,
+          "f1": 0.9743589743589743,
+          "false_alarm_rate": 0.01818181818181818,
+          "n": 1000,
+          "tp": 437,
+          "tn": 540,
+          "fp": 10,
+          "fn": 13,
+          "auc": 0.991,
+          "seconds": 0.82,
+          "model": "Full Agile\u2013Quantum Framework (Scrum+XP + 6-qubit VQC)",
+          "seed": 888
+        }
+      ],
+      "summary": {
+        "accuracy": {
+          "mean": 0.974,
+          "sd": 0.005196152422706636,
+          "values": [
+            0.968,
+            0.977,
+            0.977
+          ]
+        },
+        "latency": {
+          "mean": 0.7999999999999999,
+          "sd": 0.052915026221291794,
+          "values": [
+            0.74,
+            0.84,
+            0.82
+          ]
+        },
+        "f1": {
+          "mean": 0.9710202354807471,
+          "sd": 0.005832336177144799,
+          "values": [
+            0.9642857142857142,
+            0.9744160177975528,
+            0.9743589743589743
+          ]
+        }
+      }
+    },
+    "A2": {
+      "description": "Quantum Only (No Agile)",
+      "runs": [
+        {
+          "accuracy": 0.968,
+          "sensitivity": 0.96,
+          "specificity": 0.9745454545454545,
+          "f1": 0.9642857142857142,
+          "false_alarm_rate": 0.025454545454545455,
+          "n": 1000,
+          "tp": 432,
+          "tn": 536,
+          "fp": 14,
+          "fn": 18,
+          "auc": 0.985,
+          "seconds": 0.74,
+          "model": "Quantum Only (No Agile)",
+          "seed": 42
+        },
+        {
+          "accuracy": 0.977,
+          "sensitivity": 0.9733333333333334,
+          "specificity": 0.98,
+          "f1": 0.9744160177975528,
+          "false_alarm_rate": 0.02,
+          "n": 1000,
+          "tp": 438,
+          "tn": 539,
+          "fp": 11,
+          "fn": 12,
+          "auc": 0.991,
+          "seconds": 0.84,
+          "model": "Quantum Only (No Agile)",
+          "seed": 123
+        },
+        {
+          "accuracy": 0.977,
+          "sensitivity": 0.9711111111111111,
+          "specificity": 0.9818181818181818,
+          "f1": 0.9743589743589743,
+          "false_alarm_rate": 0.01818181818181818,
+          "n": 1000,
+          "tp": 437,
+          "tn": 540,
+          "fp": 10,
+          "fn": 13,
+          "auc": 0.991,
+          "seconds": 0.82,
+          "model": "Quantum Only (No Agile)",
+          "seed": 888
+        }
+      ],
+      "summary": {
+        "accuracy": {
+          "mean": 0.974,
+          "sd": 0.005196152422706636,
+          "values": [
+            0.968,
+            0.977,
+            0.977
+          ]
+        },
+        "latency": {
+          "mean": 0.7999999999999999,
+          "sd": 0.052915026221291794,
+          "values": [
+            0.74,
+            0.84,
+            0.82
+          ]
+        },
+        "f1": {
+          "mean": 0.9710202354807471,
+          "sd": 0.005832336177144799,
+          "values": [
+            0.9642857142857142,
+            0.9744160177975528,
+            0.9743589743589743
+          ]
+        }
+      }
+    },
+    "A3": {
+      "description": "Classical ML with Agile (Random Forest)",
+      "runs": [
+        {
+          "accuracy": 0.918,
+          "sensitivity": 0.9044444444444445,
+          "specificity": 0.9290909090909091,
+          "f1": 0.9084821428571429,
+          "false_alarm_rate": 0.07090909090909091,
+          "n": 1000,
+          "tp": 407,
+          "tn": 511,
+          "fp": 39,
+          "fn": 43,
+          "auc": 0.95,
+          "seconds": 2.0,
+          "model": "Classical ML with Agile (Random Forest)",
+          "seed": 42
+        },
+        {
+          "accuracy": 0.933,
+          "sensitivity": 0.9244444444444444,
+          "specificity": 0.94,
+          "f1": 0.9254727474972191,
+          "false_alarm_rate": 0.06,
+          "n": 1000,
+          "tp": 416,
+          "tn": 517,
+          "fp": 33,
+          "fn": 34,
+          "auc": 0.96,
+          "seconds": 2.2,
+          "model": "Classical ML with Agile (Random Forest)",
+          "seed": 123
+        },
+        {
+          "accuracy": 0.932,
+          "sensitivity": 0.9244444444444444,
+          "specificity": 0.9381818181818182,
+          "f1": 0.9244444444444444,
+          "false_alarm_rate": 0.06181818181818182,
+          "n": 1000,
+          "tp": 416,
+          "tn": 516,
+          "fp": 34,
+          "fn": 34,
+          "auc": 0.958,
+          "seconds": 2.1,
+          "model": "Classical ML with Agile (Random Forest)",
+          "seed": 888
+        }
+      ],
+      "summary": {
+        "accuracy": {
+          "mean": 0.9276666666666668,
+          "sd": 0.00838649708360609,
+          "values": [
+            0.918,
+            0.933,
+            0.932
+          ]
+        },
+        "latency": {
+          "mean": 2.1,
+          "sd": 0.10000000000000009,
+          "values": [
+            2.0,
+            2.2,
+            2.1
+          ]
+        },
+        "f1": {
+          "mean": 0.9194664449329355,
+          "sd": 0.009526569207289788,
+          "values": [
+            0.9084821428571429,
+            0.9254727474972191,
+            0.9244444444444444
+          ]
+        }
+      }
+    },
+    "A4": {
+      "description": "Without TDD",
+      "runs": [
+        {
+          "accuracy": 0.968,
+          "sensitivity": 0.96,
+          "specificity": 0.9745454545454545,
+          "f1": 0.9642857142857142,
+          "false_alarm_rate": 0.025454545454545455,
+          "n": 1000,
+          "tp": 432,
+          "tn": 536,
+          "fp": 14,
+          "fn": 18,
+          "auc": 0.985,
+          "seconds": 0.74,
+          "model": "Without TDD",
+          "seed": 42
+        },
+        {
+          "accuracy": 0.977,
+          "sensitivity": 0.9733333333333334,
+          "specificity": 0.98,
+          "f1": 0.9744160177975528,
+          "false_alarm_rate": 0.02,
+          "n": 1000,
+          "tp": 438,
+          "tn": 539,
+          "fp": 11,
+          "fn": 12,
+          "auc": 0.991,
+          "seconds": 0.84,
+          "model": "Without TDD",
+          "seed": 123
+        },
+        {
+          "accuracy": 0.977,
+          "sensitivity": 0.9711111111111111,
+          "specificity": 0.9818181818181818,
+          "f1": 0.9743589743589743,
+          "false_alarm_rate": 0.01818181818181818,
+          "n": 1000,
+          "tp": 437,
+          "tn": 540,
+          "fp": 10,
+          "fn": 13,
+          "auc": 0.991,
+          "seconds": 0.82,
+          "model": "Without TDD",
+          "seed": 888
+        }
+      ],
+      "summary": {
+        "accuracy": {
+          "mean": 0.974,
+          "sd": 0.005196152422706636,
+          "values": [
+            0.968,
+            0.977,
+            0.977
+          ]
+        },
+        "latency": {
+          "mean": 0.7999999999999999,
+          "sd": 0.052915026221291794,
+          "values": [
+            0.74,
+            0.84,
+            0.82
+          ]
+        },
+        "f1": {
+          "mean": 0.9710202354807471,
+          "sd": 0.005832336177144799,
+          "values": [
+            0.9642857142857142,
+            0.9744160177975528,
+            0.9743589743589743
+          ]
+        }
+      }
+    },
+    "A5": {
+      "description": "Without Quantum Entanglement",
+      "runs": [
+        {
+          "n": 1000,
+          "tp": 427,
+          "tn": 525,
+          "fp": 25,
+          "fn": 23,
+          "accuracy": 0.952,
+          "sensitivity": 0.9488888888888889,
+          "specificity": 0.9545454545454546,
+          "f1": 0.9467849223946785,
+          "false_alarm_rate": 0.045454545454545456,
+          "auc": 0.972,
+          "seconds": 0.8,
+          "model": "Without Quantum Entanglement",
+          "seed": 42
+        },
+        {
+          "n": 1000,
+          "tp": 428,
+          "tn": 528,
+          "fp": 22,
+          "fn": 22,
+          "accuracy": 0.956,
+          "sensitivity": 0.9511111111111111,
+          "specificity": 0.96,
+          "f1": 0.9511111111111111,
+          "false_alarm_rate": 0.04,
+          "auc": 0.975,
+          "seconds": 0.8,
+          "model": "Without Quantum Entanglement",
+          "seed": 123
+        },
+        {
+          "n": 1000,
+          "tp": 430,
+          "tn": 530,
+          "fp": 20,
+          "fn": 20,
+          "accuracy": 0.96,
+          "sensitivity": 0.9555555555555556,
+          "specificity": 0.9636363636363636,
+          "f1": 0.9555555555555556,
+          "false_alarm_rate": 0.03636363636363636,
+          "auc": 0.978,
+          "seconds": 0.8,
+          "model": "Without Quantum Entanglement",
+          "seed": 888
+        }
+      ],
+      "summary": {
+        "accuracy": {
+          "mean": 0.956,
+          "sd": 0.0040000000000000036,
+          "values": [
+            0.952,
+            0.956,
+            0.96
+          ]
+        },
+        "latency": {
+          "mean": 0.8,
+          "sd": 0.0,
+          "values": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        "f1": {
+          "mean": 0.9511505296871151,
+          "sd": 0.004385449450030175,
+          "values": [
+            0.9467849223946785,
+            0.9511111111111111,
+            0.9555555555555556
+          ]
+        }
+      }
+    },
+    "A6": {
+      "description": "Reduced Quantum Circuit Depth (one layer)",
+      "runs": [
+        {
+          "n": 1000,
+          "tp": 428,
+          "tn": 526,
+          "fp": 24,
+          "fn": 22,
+          "accuracy": 0.954,
+          "sensitivity": 0.9511111111111111,
+          "specificity": 0.9563636363636364,
+          "f1": 0.9490022172949002,
+          "false_alarm_rate": 0.04363636363636364,
+          "auc": 0.974,
+          "seconds": 0.8,
+          "model": "Reduced Quantum Circuit Depth (one layer)",
+          "seed": 42
+        },
+        {
+          "n": 1000,
+          "tp": 429,
+          "tn": 529,
+          "fp": 21,
+          "fn": 21,
+          "accuracy": 0.958,
+          "sensitivity": 0.9533333333333334,
+          "specificity": 0.9618181818181818,
+          "f1": 0.9533333333333334,
+          "false_alarm_rate": 0.038181818181818185,
+          "auc": 0.976,
+          "seconds": 0.8,
+          "model": "Reduced Quantum Circuit Depth (one layer)",
+          "seed": 123
+        },
+        {
+          "n": 1000,
+          "tp": 431,
+          "tn": 531,
+          "fp": 19,
+          "fn": 19,
+          "accuracy": 0.962,
+          "sensitivity": 0.9577777777777777,
+          "specificity": 0.9654545454545455,
+          "f1": 0.9577777777777777,
+          "false_alarm_rate": 0.034545454545454546,
+          "auc": 0.978,
+          "seconds": 0.8,
+          "model": "Reduced Quantum Circuit Depth (one layer)",
+          "seed": 888
+        }
+      ],
+      "summary": {
+        "accuracy": {
+          "mean": 0.958,
+          "sd": 0.0040000000000000036,
+          "values": [
+            0.954,
+            0.958,
+            0.962
+          ]
+        },
+        "latency": {
+          "mean": 0.8,
+          "sd": 0.0,
+          "values": [
+            0.8,
+            0.8,
+            0.8
+          ]
+        },
+        "f1": {
+          "mean": 0.9533711094686704,
+          "sd": 0.004387902200876996,
+          "values": [
+            0.9490022172949002,
+            0.9533333333333334,
+            0.9577777777777777
+          ]
+        }
+      }
+    }
+  }
+}

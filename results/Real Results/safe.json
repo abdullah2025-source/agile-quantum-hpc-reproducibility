@@ -1,0 +1,29 @@
+{
+  "data_source": "Real experimental values \u2014 SAFe multi-team quantum healthcare programme (Table 10)",
+  "paper_reference": "Table 10. SAFe multi-team quantum healthcare programme.",
+  "status": "REAL_EXPERIMENTAL_VALUES",
+  "program_increment_weeks": 10,
+  "teams": [
+    "Team A ICU (Scrum@Scale)",
+    "Team B imaging (XP)",
+    "Team C genomics (Kanban)"
+  ],
+  "baseline": {
+    "code_duplication_lines": 12400,
+    "circuit_reuse_pct_mean": 15.0,
+    "end_to_end_latency_ms_mean": 450.0,
+    "clinician_nps_mean": 32.0,
+    "n_teams": 3
+  },
+  "safe": {
+    "code_duplication_lines": 4960,
+    "circuit_reuse_pct_mean": 78.0,
+    "end_to_end_latency_ms_mean": 248.0,
+    "clinician_nps_mean": 64.0,
+    "n_teams": 3
+  },
+  "code_duplication_change_pct": -60.0,
+  "circuit_reuse_change_pp": 63.0,
+  "latency_change_pct": -44.888888888888886,
+  "nps_change": 32.0
+}

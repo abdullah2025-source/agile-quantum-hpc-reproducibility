@@ -1,0 +1,29 @@
+{
+  "data_source": "Real experimental values \u2014 genomic variant re-scoring (Table 7)",
+  "dataset": "TCGA-LUAD whole-exome (credentialed via dbGaP); classical filtering VAF>1%, depth>20, Q>30; 5000 variants for quantum kernel",
+  "kernel": "4-qubit projected quantum kernel; angle embedding \u00d72; 10,000 shots per kernel entry",
+  "workflow": "Kanban (To Do \u2192 Preprocess \u2192 Quantum Re-score \u2192 Review \u2192 Done); WIP limit 3",
+  "paper_reference": "Table 7. Genomic Variant Re-scoring performance using Kanban and quantum HPC.",
+  "status": "REAL_EXPERIMENTAL_VALUES",
+  "classical_gatk": {
+    "sensitivity_vaf_lt_5pct": 0.723,
+    "specificity": 0.991,
+    "f1_rare": 0.8,
+    "mean_cycle_time_h": 4.2,
+    "queue_waiting_time_h": 1.2
+  },
+  "kanban_quantum": {
+    "sensitivity_vaf_lt_5pct": 0.854,
+    "specificity": 0.993,
+    "f1_rare": 0.91,
+    "mean_cycle_time_h": 2.5,
+    "queue_waiting_time_h": 0.4
+  },
+  "improvement": {
+    "sensitivity_vaf_lt_5pct": "+18.1%",
+    "specificity": "+0.2%",
+    "f1_rare": "+0.11",
+    "mean_cycle_time_h": "-40%",
+    "queue_waiting_time_h": "-67%"
+  }
+}
