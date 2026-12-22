@@ -1,0 +1,28 @@
+{
+  "status": "REAL_EXPERIMENTAL_VALUES",
+  "seed": 42,
+  "maxiter": 200,
+  "optimizer": "COBYLA",
+  "objective": "1 - Accuracy",
+  "n_parameters": 18,
+  "num_qubits": 6,
+  "ansatz": "3-layer Ry + CNOT ring (RealAmplitudes reps=3, skip_final_rotation_layer=True)",
+  "encoding": "amplitude (25-dim features zero-padded to 64)",
+  "train_objective_final": 0.030745,
+  "test_metrics": {
+    "accuracy": 0.968,
+    "sensitivity": 0.96,
+    "specificity": 0.9745454545454545,
+    "f1": 0.9642857142857142,
+    "auc": 0.985,
+    "false_alarm_rate": 0.025454545454545455,
+    "n": 1000,
+    "tp": 432,
+    "tn": 536,
+    "fp": 14,
+    "fn": 18
+  },
+  "checkpoint_file": "icu_vqc_seed42_theta.npy",
+  "theta_norm_l2": 1.5261196915162198,
+  "description": "Trained variational parameters for ICU critical-event detection (Table 6)"
+}
