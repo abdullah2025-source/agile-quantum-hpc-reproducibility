@@ -1,8 +1,6 @@
 Supporting materials for the manuscript  
 **“Personalized Healthcare Advancement and Real-Time Monitoring through a Multi-Framework Agile-Quantum HPC Ecosystem”**  
 
-**Zenodo deposit:** https://zenodo.org/records/24094690 — upload this package as a new version and cite the new version DOI.
-
 **Status:** `REAL_EXPERIMENTAL_VALUES` for deposited experimental outputs (Tables 6–12) and DUD-E labels (Table 9). Synthetic demo paths remain clearly labelled `SYNTHETIC` where used for pipeline smoke tests only.
 
 ## 1. Package layout
